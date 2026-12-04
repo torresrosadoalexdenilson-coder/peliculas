@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cines | CineMax</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/cines.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/oscuro.css">
+</head>
+
+<body data-page="cines">
+
+<header id="header"></header>
+
+<main>
+
+    <!-- BANNER CON IMAGEN DE FONDO -->
+    <section class="titulo-pagina cines-banner">
+        <div class="contenido-banner-cines">
+            <h1>NUESTROS CINES</h1>
+            <p>Encuentra tu cine favorito y vive una experiencia increíble.</p>
+        </div>
+    </section>
+
+    <section class="seccion">
+
+        <h2>Encuentra tu cine</h2>
+
+        <div class="busqueda-cines">
+            <label for="ciudad">Selecciona tu ciudad</label>
+            <select id="ciudad">
+                <option value="todas">Todas las ciudades</option>
+                <option value="lima">Lima</option>
+                <option value="arequipa">Arequipa</option>
+                <option value="cusco">Cusco</option>
+                <option value="trujillo">Trujillo</option>
+                <option value="piura">Piura</option>
+            </select>
+        </div>
+
+        <div class="lista-cines">
+
+            <article class="cine-card" data-ciudad="lima">
+                <img src="img/cine1.jpg" alt="Cineplanet Centro">
+                <div>
+                    <span class="subtitulo">LIMA</span>
+                    <h3>Cineplanet Centro Jr. de la Unión</h3>
+                    <p>Complejo ubicado en el centro de Lima, con funciones de cine y venta de entradas.</p>
+                    <button class="btn-azul ubicacion" data-cine="lima">
+                        VER INFORMACIÓN
+                    </button>
+                </div>
+            </article>
+
+            <article class="cine-card" data-ciudad="arequipa">
+                <img src="img/cine2.jpg" alt="Cineplanet Arequipa">
+                <div>
+                    <span class="subtitulo">AREQUIPA</span>
+                    <h3>Cineplanet Arequipa Real Plaza</h3>
+                    <p>Ubicado en Cayma, cuenta con seis salas de cine.</p>
+                    <button class="btn-azul ubicacion" data-cine="arequipa">
+                        VER INFORMACIÓN
+                    </button>
+                </div>
+            </article>
+
+            <article class="cine-card" data-ciudad="cusco">
+                <img src="img/cine3.jpg" alt="Cineplanet Cusco">
+                <div>
+                    <span class="subtitulo">CUSCO</span>
+                    <h3>Cineplanet Cusco</h3>
+                    <p>Complejo de Cineplanet en la ciudad del Cusco.</p>
+                    <button class="btn-azul ubicacion" data-cine="cusco">
+                        VER INFORMACIÓN
+                    </button>
+                </div>
+            </article>
+
+            <article class="cine-card" data-ciudad="trujillo">
+                <img src="img/cine4.jpg" alt="Cineplanet Trujillo">
+                <div>
+                    <span class="subtitulo">TRUJILLO</span>
+                    <h3>Cineplanet Trujillo Centro</h3>
+                    <p>Cuenta con cinco salas de cine en el centro de Trujillo.</p>
+                    <button class="btn-azul ubicacion" data-cine="trujillo">
+                        VER INFORMACIÓN
+                    </button>
+                </div>
+            </article>
+
+            <article class="cine-card" data-ciudad="piura">
+                <img src="img/cine5.jpg" alt="Cineplanet Piura">
+                <div>
+                    <span class="subtitulo">PIURA</span>
+                    <h3>Cineplanet Piura Real Plaza</h3>
+                    <p>Complejo con seis salas ubicado en Piura.</p>
+                    <button class="btn-azul ubicacion" data-cine="piura">
+                        VER INFORMACIÓN
+                    </button>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="sinCines" hidden>No encontramos cines en esta ciudad.</p>
+
+    </section>
+
+</main>
+
+<footer id="footer"></footer>
+
+<script src="js/script.js"></script>
+<script src="js/cines.js"></script>
+
+</body>
+</html>

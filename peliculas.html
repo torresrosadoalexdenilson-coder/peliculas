@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Películas | CineMax</title>
+
+    <!-- Archivos CSS -->
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/peliculas.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/oscuro.css">
+</head>
+
+<body data-page="peliculas">
+
+    <!-- ENCABEZADO -->
+    <header id="header"></header>
+
+    <main>
+
+        <!-- CARRUSEL / SLIDER PRINCIPAL -->
+        <section class="carrusel-banner" id="carruselPeliculas">
+            <div class="carrusel-slides">
+                <div class="slide activo">
+                    <img src="img/foto16.jpg" alt="Destacado 1">
+                </div>
+                <div class="slide">
+                    <img src="img/foto17.jpg" alt="Destacado 2">
+                </div>
+                <div class="slide">
+                    <img src="img/foto18.jpg" alt="Destacado 3">
+                </div>
+                <div class="slide">
+                    <img src="img/foto19.jpg" alt="Destacado 4">
+                </div>
+            </div>
+
+            <!-- FLECHAS LATERALES -->
+            <button class="carrusel-btn prev" id="btnPrev" aria-label="Anterior">&#10094;</button>
+            <button class="carrusel-btn next" id="btnNext" aria-label="Siguiente">&#10095;</button>
+
+            <!-- INDICADORES INFERIORES -->
+            <div class="carrusel-indicadores" id="carruselIndicadores">
+                <span class="punto activo" data-indice="0"></span>
+                <span class="punto" data-indice="1"></span>
+                <span class="punto" data-indice="2"></span>
+                <span class="punto" data-indice="3"></span>
+            </div>
+        </section>
+
+        <section class="seccion">
+
+            <!-- PESTAÑAS -->
+            <div class="pestanas">
+
+                <button class="pestana activa" data-tipo="cartelera">
+                    En cartelera
+                </button>
+
+                <button class="pestana" data-tipo="proximos">
+                    Próximos estrenos
+                </button>
+
+            </div>
+
+            <!-- FILTROS -->
+            <div class="filtros-pelicula">
+
+                <div>
+                    <label for="ciudadFiltro">Filtrar por ciudad</label>
+
+                    <select id="ciudadFiltro">
+                        <option value="">Todas las ciudades</option>
+                        <option>Lima</option>
+                        <option>Arequipa</option>
+                        <option>Cusco</option>
+                        <option>Trujillo</option>
+                        <option>Piura</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="generoFiltro">Género</label>
+
+                    <select id="generoFiltro">
+                        <option value="">Todos</option>
+                        <option>Acción</option>
+                        <option>Terror</option>
+                        <option>Comedia</option>
+                        <option>Animación</option>
+                        <option>Drama</option>
+                    </select>
+                </div>
+
+                <input
+                    id="buscarPelicula"
+                    type="search"
+                    placeholder="Buscar película..."
+                >
+
+            </div>
+
+            <!-- CARTELERA -->
+            <div class="cartelera" id="cartelera">
+
+                <!-- PELÍCULA 1 -->
+                <article class="movie ficha"
+                    data-genero="Acción"
+                    data-tipo="cartelera">
+
+                    <img src="img/pelicula1.jpg" alt="Spider Man">
+
+                    <div class="movie-info">
+                        <h3>Spider man Un nuevo nuevo dia</h3>
+                        <p>Acción | 2h 00min | +14</p>
+                        <span>Disponible en 2D</span>
+
+                        <button class="btn-rojo comprar"
+                            data-pelicula="Spider man Un nuevo nuevo dia">
+                            COMPRAR
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- PELÍCULA 2 -->
+                <article class="movie ficha"
+                    data-genero="Animación"
+                    data-tipo="cartelera">
+
+                    <img src="img/pelicula2.jpg" alt="One Piece">
+
+                    <div class="movie-info">
+                        <h3>ONE PIECE Doble Aventura</h3>
+                        <p>Animación | 1h 45min | ATP</p>
+                        <span>Disponible en 2D</span>
+
+                        <button class="btn-rojo comprar"
+                            data-pelicula="ONE PIECE Doble Aventura">
+                            COMPRAR
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- PELÍCULA 3 -->
+                <article class="movie ficha"
+                    data-genero="Terror"
+                    data-tipo="cartelera">
+
+                    <img src="img/pelicula3.jpg" alt="Noche Sin Paz 2">
+
+                    <div class="movie-info">
+                        <h3>Noche Sin Paz 2</h3>
+                        <p>Terror | 1h 55min | +18</p>
+                        <span>Disponible en 2D</span>
+
+                        <button class="btn-rojo comprar"
+                            data-pelicula="Noche Sin Paz 2">
+                            COMPRAR
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- PELÍCULA 4 -->
+                <article class="movie ficha"
+                    data-genero="Acción"
+                    data-tipo="cartelera">
+
+                    <img src="img/pelicula4.jpg" alt="Coquito">
+
+                    <div class="movie-info">
+                        <h3>Coquito: La Película</h3>
+                        <p>Acción | 2h 10min | +14</p>
+                        <span>Disponible en 2D</span>
+
+                        <button class="btn-rojo comprar"
+                            data-pelicula="Coquito: La Película">
+                            COMPRAR
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- PELÍCULA 5 -->
+                <article class="movie ficha"
+                    data-genero="Comedia"
+                    data-tipo="cartelera">
+
+                    <img src="img/pelicula5.jpg" alt="Olaya">
+
+                    <div class="movie-info">
+                        <h3>Olaya</h3>
+                        <p>Comedia | 1h 40min | ATP</p>
+                        <span>Disponible en 2D</span>
+
+                        <button class="btn-rojo comprar"
+                            data-pelicula="Olaya">
+                            COMPRAR
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- PELÍCULA 6 -->
+                <article class="movie ficha"
+                    data-genero="Comedia"
+                    data-tipo="cartelera">
+
+                    <img src="img/pelicula6.jpg" alt="La Caja del Demonio">
+
+                    <div class="movie-info">
+                        <h3>La Caja del Demonio</h3>
+                        <p>Comedia | 1h 40min | ATP</p>
+                        <span>Disponible en 2D</span>
+
+                        <button class="btn-rojo comprar"
+                            data-pelicula="La Caja del Demonio">
+                            COMPRAR
+                        </button>
+                    </div>
+
+                </article>
+
+
+                <!-- PELÍCULA 7 -->
+                <article class="movie ficha"
+                    data-genero="Comedia"
+                    data-tipo="cartelera">
+
+                    <img src="img/pelicula9.jpg" alt="FORREST GUMP [1994]">
+
+                    <div class="movie-info">
+                        <h3>FORREST GUMP [1994]</h3>
+                        <p>Comedia | 1h 40min | ATP</p>
+                        <span>Disponible en 2D</span>
+
+                        <button class="btn-rojo comprar"
+                            data-pelicula="FORREST GUMP [1994]">
+                            COMPRAR
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- PELÍCULA 8 -->
+                <article class="movie ficha"
+                    data-genero="Comedia"
+                    data-tipo="cartelera">
+
+                    <img src="img/pelicula10.jpg" alt="Shaun el Cordero: El Monstruo de Mossy Bottom">
+
+                    <div class="movie-info">
+                        <h3>Shaun el Cordero: El Monstruo de Mossy Bottom</h3>
+                        <p>Comedia | 1h 40min | ATP</p>
+                        <span>Disponible en 2D</span>
+
+                        <button class="btn-rojo comprar"
+                            data-pelicula="Shaun el Cordero: El Monstruo de Mossy Bottom">
+                            COMPRAR
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- PELÍCULA 9 -->
+                <article class="movie ficha"
+                    data-genero="Comedia"
+                    data-tipo="cartelera">
+
+                    <img src="img/pelicula20.jpg" alt="Puedes Verlo Todo">
+
+                    <div class="movie-info">
+                        <h3>Puedes Verlo Todo</h3>
+                        <p>Comedia | 1h 40min | ATP</p>
+                        <span>Disponible en 2D</span>
+
+                        <button class="btn-rojo comprar"
+                            data-pelicula="Puedes Verlo Todo">
+                            COMPRAR
+                        </button>
+                    </div>
+
+                </article>
+
+                
+
+                <!-- PRÓXIMOS ESTRENOS -->
+
+                <!-- PELÍCULA 10 -->
+                <article class="movie ficha"
+                    data-genero="Drama"
+                    data-tipo="proximos">
+
+                    <img src="img/pelicula7.jpg" alt="Avengers Doomsday">
+
+                    <div class="movie-info">
+                        <h3>Avengers Doomsday</h3>
+                        <p>Drama | 1h 50min | +14</p>
+                        <span>Próximo estreno</span>
+
+                        <button class="btn-rojo comprar"
+                            data-pelicula="Avengers Doomsday">
+                            MÁS INFORMACIÓN
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- PELÍCULA 11 -->
+                <article class="movie ficha"
+                    data-genero="Drama"
+                    data-tipo="proximos">
+
+                    <img src="img/pelicula8.jpg" alt="El Ángel Guardián">
+
+                    <div class="movie-info">
+                        <h3>El Ángel Guardián</h3>
+                        <p>Drama | 1h 50min | +14</p>
+                        <span>Próximo estreno</span>
+
+                        <button class="btn-rojo comprar"
+                            data-pelicula="El Angel Guardian">
+                            MÁS INFORMACIÓN
+                        </button>
+                    </div>
+
+                </article>
+
+            </div>
+
+
+          
+
+
+            <!-- MENSAJE SIN RESULTADOS -->
+            <p id="sinResultados" hidden>
+                No encontramos películas.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="footer">
+        <div class="footer-redes-barra">
+            <span>Síguenos en</span>
+            <div class="redes-iconos">
+                <a href="https://www.facebook.com/cineplanet" target="_blank" rel="noopener" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                    </svg>
+                </a>
+                <a href="https://x.com/cineplanet" target="_blank" rel="noopener" aria-label="X">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 4l11.733 16h4.267l-11.733 -16z"/>
+                        <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/>
+                    </svg>
+                </a>
+                <a href="https://www.youtube.com/channel/UCbKcf3bFY05mOS-GjLPLwsQ" target="_blank" rel="noopener" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="5" width="20" height="14" rx="4"/>
+                        <polygon points="10 9 15 12 10 15 10 9"/>
+                    </svg>
+                </a>
+                <a href="https://www.instagram.com/cineplanetoficial/" target="_blank" rel="noopener" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                </a>
+                <a href="https://www.tiktok.com/@cineplanetoficial?lang=es" target="_blank" rel="noopener" aria-label="TikTok">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ARCHIVOS JAVASCRIPT -->
+    <script src="js/script.js"></script>
+    <script src="js/peliculas.js"></script>
+
+</body>
+</html>

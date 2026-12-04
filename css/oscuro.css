@@ -1,0 +1,67 @@
+body.dark-mode {
+  background: #111a2a;
+  color: #f2f4f8;
+}
+
+.dark-mode .seccion,
+.dark-mode .beneficios,
+.dark-mode .registro {
+  background: #111a2a;
+}
+
+.dark-mode .cabecera-seccion h2,
+.dark-mode .seccion h2,
+.dark-mode .movie h3,
+.dark-mode .cine-card h3,
+.dark-mode .promo h2,
+.dark-mode .niveles h3 {
+  color: white;
+}
+
+.dark-mode .movie,
+.dark-mode .cine-card,
+.dark-mode .promo,
+.dark-mode .producto,
+.dark-mode .servicios article,
+.dark-mode .servicios > a,
+.dark-mode .registro form,
+.dark-mode .niveles article {
+  background: #1e2a40;
+  color: white;
+  border-color: #35435a;
+}
+
+.dark-mode .servicios article:hover,
+.dark-mode .servicios > a:hover {
+  background: #304b75;
+}
+
+.dark-mode .carrito-panel {
+  background: #1e2a40;
+}
+
+.dark-mode .carrito-panel h2 {
+  color: white;
+}
+
+.dark-mode .categoria {
+  background: #1e2a40;
+  color: white;
+  border-color: #44516a;
+}
+
+.dark-mode .categoria.activa {
+  background: var(--azul-claro);
+}
+
+.dark-mode input,
+.dark-mode select,
+.dark-mode textarea {
+  background: #1e2a40;
+  color: white;
+  border-color: #44516a;
+}
+
+.dark-mode .producto img {
+  background: #25334a;
+}

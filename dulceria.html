@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dulcería | CineMax</title>
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/dulceria.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/oscuro.css">
+</head>
+<body data-page="dulceria">
+
+<header id="header"></header>
+
+<main>
+<section class="titulo-pagina">
+<h1>NUESTRA DULCERÍA</h1>
+<p>La mejor compañía para tu película favorita.</p>
+</section>
+
+<section class="seccion">
+<div class="cabecera-seccion">
+<h2>Combos y productos</h2>
+<div class="carrito-resumen">
+🛒 <span id="cantidadCarrito">0</span> productos |
+S/ <span id="totalCarrito">0.00</span>
+</div>
+</div>
+
+<div class="categorias">
+<button class="categoria activa" data-categoria="todos">Todos</button>
+<button class="categoria" data-categoria="snacks">Snacks</button>
+<button class="categoria" data-categoria="bebidas">Bebidas</button>
+<button class="categoria" data-categoria="combos">Combos</button>
+</div>
+
+<div class="productos" id="productos">
+
+<article class="producto" data-categoria="snacks">
+<img src="img/popcorn.jpg" alt="Pop Corn">
+<h3>Pop Corn clásico</h3>
+<p>S/ 12.00</p>
+<button class="btn-rojo agregar" data-nombre="Pop Corn clásico" data-precio="12">AGREGAR</button>
+</article>
+
+<article class="producto" data-categoria="snacks">
+<img src="img/nachos.jpg" alt="Nachos">
+<h3>Nachos con queso</h3>
+<p>S/ 15.00</p>
+<button class="btn-rojo agregar" data-nombre="Nachos" data-precio="15">AGREGAR</button>
+</article>
+
+<article class="producto" data-categoria="bebidas">
+<img src="img/bebidas.jpg" alt="Bebida">
+<h3>Bebida grande</h3>
+<p>S/ 9.00</p>
+<button class="btn-rojo agregar" data-nombre="Bebida grande" data-precio="9">AGREGAR</button>
+</article>
+
+<article class="producto" data-categoria="combos">
+<img src="img/combo1.jpg" alt="Combo">
+<h3>Combo clásico</h3>
+<p>S/ 25.00</p>
+<button class="btn-rojo agregar" data-nombre="Combo clásico" data-precio="25">AGREGAR</button>
+</article>
+
+<article class="producto" data-categoria="combos">
+<img src="img/combo2.jpg" alt="Combo">
+<h3>Combo pareja</h3>
+<p>S/ 35.00</p>
+<button class="btn-rojo agregar" data-nombre="Combo pareja" data-precio="35">AGREGAR</button>
+</article>
+
+<article class="producto" data-categoria="combos">
+<img src="img/combo3.jpg" alt="Combo">
+<h3>Combo familiar</h3>
+<p>S/ 48.00</p>
+<button class="btn-rojo agregar" data-nombre="Combo familiar" data-precio="48">AGREGAR</button>
+</article>
+
+</div>
+
+<div class="carrito-panel">
+<h2>Mi pedido</h2>
+<ul id="listaCarrito"></ul>
+<button id="vaciarCarrito" class="btn-azul">VACIAR</button>
+<button id="finalizarPedido" class="btn-rojo">FINALIZAR PEDIDO</button>
+</div>
+</section>
+</main>
+
+<footer id="footer"></footer>
+<script src="js/script.js"></script>
+<script src="js/dulceria.js"></script>
+</body>
+</html>

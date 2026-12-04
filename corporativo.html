@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Corporativo | CineMax</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/corporativo.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/oscuro.css">
+</head>
+
+<body data-page="corporativo">
+
+    <header id="header"></header>
+
+    <main>
+
+        <!-- BANNER CORPORATIVO -->
+        <section class="corporativo-banner">
+
+            <div>
+                <span>CINEMAX CORPORATIVO</span>
+
+                <h1>UNA EXPERIENCIA DIFERENTE PARA TU EMPRESA</h1>
+
+                <p>Organiza eventos y funciones privadas en nuestras salas.</p>
+
+                <a href="#contacto" class="btn-rojo">
+                    SOLICITAR INFORMACIÓN
+                </a>
+            </div>
+
+        </section>
+
+        <!-- SERVICIOS -->
+        <section class="seccion">
+
+            <h2>Soluciones corporativas</h2>
+
+            <div class="servicios">
+
+                <article>
+                    <span>🎬</span>
+                    <h3>Funciones privadas</h3>
+                    <p>Disfruta de una película con tu equipo.</p>
+                </article>
+
+                <article>
+                    <span>🏢</span>
+                    <h3>Eventos empresariales</h3>
+                    <p>Organiza eventos en nuestras instalaciones.</p>
+                </article>
+
+                <article>
+                    <span>📽️</span>
+                    <h3>Presentaciones</h3>
+                    <p>Proyecta contenido en pantalla grande.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULARIO -->
+        <section class="seccion registro" id="contacto">
+
+            <h2>Solicita una cotización</h2>
+
+            <form id="formCorporativo">
+
+                <input type="text" placeholder="Nombre de la empresa" required>
+
+                <input type="text" placeholder="Nombre del contacto" required>
+
+                <input type="email" placeholder="Correo electrónico" required>
+
+                <input type="tel" placeholder="Teléfono" required>
+
+                <select required>
+                    <option value="">Selecciona el servicio</option>
+                    <option>Función privada</option>
+                    <option>Evento empresarial</option>
+                    <option>Presentación</option>
+                </select>
+
+                <input type="number" min="1" placeholder="Cantidad de asistentes" required>
+
+                <textarea rows="5" placeholder="Cuéntanos sobre tu evento" required></textarea>
+
+                <button type="submit" class="btn-rojo">
+                    ENVIAR SOLICITUD
+                </button>
+
+            </form>
+
+            <p id="mensajeCorporativo"></p>
+
+        </section>
+
+    </main>
+
+    <footer id="footer"></footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

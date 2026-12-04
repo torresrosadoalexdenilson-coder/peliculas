@@ -1,0 +1,300 @@
+/* CARRUSEL BANNER */
+.carrusel-banner {
+  position: relative;
+  width: 100%;
+  height: 440px;
+  overflow: hidden;
+  background-color: #061c3d;
+}
+
+.carrusel-slides {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.carrusel-slides .slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.6s ease-in-out;
+}
+
+.carrusel-slides .slide.activo {
+  opacity: 1;
+  visibility: visible;
+}
+
+.carrusel-slides .slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* FLECHAS LATERALES */
+.carrusel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(15, 23, 42, 0.65);
+  color: #ffffff;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.carrusel-btn:hover {
+  background: rgba(15, 23, 42, 0.95);
+  transform: translateY(-50%) scale(1.08);
+}
+
+.carrusel-btn.prev {
+  left: 20px;
+}
+
+.carrusel-btn.next {
+  right: 20px;
+}
+
+/* INDICADORES INFERIORES */
+.carrusel-indicadores {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+
+.carrusel-indicadores .punto {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.carrusel-indicadores .punto.activo {
+  background: #ffffff;
+  transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+  .carrusel-banner {
+    height: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .carrusel-banner {
+    height: 210px;
+  }
+  .carrusel-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+}
+
+
+/* PESTAÑAS */
+.pestanas {
+  display: flex;
+  gap: 12px;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 25px;
+}
+
+.pestana {
+  background: none;
+  border: none;
+  padding: 13px 18px;
+  font-weight: 800;
+  color: #777;
+  cursor: pointer;
+}
+
+.pestana.activa {
+  color: var(--rojo);
+  border-bottom: 3px solid var(--rojo);
+}
+
+/* FILTROS */
+.filtros-pelicula {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  gap: 15px;
+  margin-bottom: 30px;
+  align-items: end;
+}
+
+.filtros-pelicula label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+/* CARTELERA */
+.cartelera {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  align-items: start;
+}
+
+/* TARJETAS */
+.cartelera .movie {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+/* IMÁGENES VERTICALES */
+.cartelera .movie img {
+  display: block;
+  width: 100% !important;
+  height: 350px !important;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* INFORMACIÓN */
+.movie-info {
+  padding: 10px;
+}
+
+.movie-info h3 {
+  padding: 0 0 5px;
+}
+
+.movie-info p,
+.movie-info span {
+  padding: 0 0 8px;
+}
+
+.movie-info button {
+  margin-top: 10px;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+  .cartelera {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* CELULAR */
+@media (max-width: 480px) {
+  .cartelera {
+    grid-template-columns: 1fr;
+  }
+
+  .filtros-pelicula {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* BARRA DE REDES SOCIALES (ESTILO CINEPLANET) */
+.footer-redes-barra {
+  background-color: #00468c;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 22px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  color: #ffffff;
+  font-family: inherit;
+}
+
+.footer-redes-barra span {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.redes-iconos {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.redes-iconos a {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid #ffffff;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.redes-iconos a svg {
+  width: 18px;
+  height: 18px;
+}
+
+.redes-iconos a:hover {
+  background-color: #ffffff;
+  color: #00468c;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+  .footer-redes-barra {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+.footer-redes-contacto {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.footer-redes-contacto a {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1.2px solid rgba(255, 255, 255, 0.75);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+.footer-redes-contacto a svg {
+  width: 12px !important;
+  height: 12px !important;
+}
+
+.footer-redes-contacto a:hover {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: #0b192c;
+  transform: translateY(-1px);
+}
